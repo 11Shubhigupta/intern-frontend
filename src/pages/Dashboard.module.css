@@ -1,0 +1,25 @@
+.container {
+    max-width: 600px;
+    margin: 40px auto;
+    background: #ffffff;
+    background-color: rgb(235, 158, 85);
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+    font-family: "Segoe UI", sans-serif;
+}
+
+h2 {
+    text-align: center;
+    color: #131312;
+    margin-bottom: 30px;
+    background-color: rgb(235, 158, 85);
+}
+
+p {
+    font-size: 18px;
+    color: #1a1717;
+    margin: 12px 0;
+    
+    background-color: rgb(235, 158, 85);
+}
